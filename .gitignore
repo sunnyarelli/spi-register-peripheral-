@@ -1,0 +1,5 @@
+fpga/build/
+*.vvp
+*.vcd
+mcu/test/test_spi_regs
+mcu/test/test_spi_regs.exe

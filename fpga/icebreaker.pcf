@@ -1,0 +1,12 @@
+# iCEBreaker v1.0 (iCE40UP5K-SG48). Package pin numbers.
+
+set_io CLK      35   # 12 MHz oscillator
+set_io BTN_N    10   # user button (active low)
+set_io LEDR_N   11   # red LED (active low)
+set_io LEDG_N   37   # green LED (active low)
+
+# SPI peripheral on PMOD1A (Digilent SPI layout: 1 CS, 2 MOSI, 3 MISO, 4 SCK; 5 GND, 6 3V3)
+set_io SPI_CS_N  4   # PMOD1A pin 1
+set_io SPI_MOSI  2   # PMOD1A pin 2
+set_io SPI_MISO 47   # PMOD1A pin 3
+set_io SPI_SCK  45   # PMOD1A pin 4
